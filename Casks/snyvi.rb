@@ -1,9 +1,9 @@
 cask "snyvi" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "2.7.0"
-  sha256 arm:   "29715c1d3b55fa66ad1906a043c0f9e4382623fcd4bfc07902b8f449568252ba",
-         intel: "61c35815ad6882b60504d5a56a909e21621525cf60cf6a58fe2a451475c596d5"
+  version "2.9.0"
+  sha256 arm:   "caadcadc4ccafeb49c8abae1466d056f8029dab0c082fb452e8a8427b866fedf",
+         intel: "cb2b87c26c33abc8c2d644380ffe279d2a32a61377b611aa3c993e119ba7ecb2"
 
   url "https://github.com/snymrova/snyvi/releases/download/v#{version}/snyvi-#{version}-#{arch}-apple-darwin.tar.gz",
       verified: "github.com/snymrova/snyvi/"
